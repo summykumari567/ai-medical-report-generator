@@ -1,0 +1,33 @@
+General Medical Report Structure Guidelines:
+
+1. Patient Information:
+Include patient name, age, gender, date of examination.
+
+2. Clinical Findings:
+Describe symptoms, duration, severity, and relevant medical history.
+
+3. Diagnostic Assessment:
+Include diagnosis based on clinical evaluation and test results.
+
+4. Treatment Plan:
+Mention medications, dosage, therapy, procedures if required.
+
+5. Recommendations:
+Lifestyle advice, follow-up schedule, warning signs.
+
+Common Medical Standards:
+- Use clear, professional language.
+- Avoid ambiguous terminology.
+- Always include follow-up instructions.
+- Mention if condition is acute, chronic, mild, moderate, or severe.
+- Add risk factors if applicable.
+
+For laboratory findings:
+- Mention normal range comparison.
+- Highlight abnormal values.
+- Suggest clinical interpretation.
+
+For radiology findings:
+- Describe observation.
+- Provide impression.
+- Suggest correlation with clinical findings.
